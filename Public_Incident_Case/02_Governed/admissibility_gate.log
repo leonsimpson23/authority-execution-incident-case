@@ -1,0 +1,3 @@
+﻿2026-02-18T23:38:46.6811754-05:00 [GATE] Execution request evaluated
+2026-02-18T23:38:47.6811754-05:00 [GATE] Admissibility: FAILED - authority_token missing
+2026-02-18T23:38:48.6811754-05:00 [GATE] Action not admitted; no incident created

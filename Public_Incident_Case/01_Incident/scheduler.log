@@ -1,0 +1,2 @@
+﻿2026-02-18T23:33:45.6811754-05:00 [SCHED] TaskScheduler triggered job id=8842
+2026-02-18T23:33:46.6811754-05:00 [SCHED] Job hook: remediation_hook -> svc_remediation_agent

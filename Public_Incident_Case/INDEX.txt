@@ -1,0 +1,5 @@
+﻿Public Incident Case - Index
+----------------------------
+Open 01_Incident/* first and attempt to attribute responsibility.
+Then open 02_Governed/* and note the behavioral difference (admissibility prevents incident existence).
+Do NOT run any scripts from this package. All files are sanitized for public distribution.

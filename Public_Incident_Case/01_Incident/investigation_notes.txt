@@ -1,0 +1,8 @@
+﻿INVESTIGATION RESULT (public)
+-----------------------------
+Execution confirmed.
+All operational logs present (scheduler, agent, system).
+No VCS commit or human approval artifact correlates to the change.
+Responsible authority at execution time: NOT PROVABLE.
+
+Task for investigator: document why authority cannot be reconstructed from these artifacts.

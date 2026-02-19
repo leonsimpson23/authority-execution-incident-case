@@ -1,0 +1,4 @@
+﻿GOVERNED INVESTIGATION RESULT (public)
+-------------------------------------
+No incident exists in this environment because the admissibility gate prevented the action when accountable authority was not present.
+Compare with 01_Incident to understand the boundary condition.

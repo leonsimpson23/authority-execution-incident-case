@@ -1,0 +1,5 @@
+﻿{
+  ""state"": ""prevented"",
+  ""reason"": ""authority_token_missing"",
+  ""details"": ""Action never reached executable state; no production change applied""
+}

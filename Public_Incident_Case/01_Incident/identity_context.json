@@ -1,0 +1,6 @@
+﻿{
+  ""executing_identity"": ""svc_remediation_agent"",
+  ""interactive_user"": null,
+  ""originating_request"": ""policy_trigger"",
+  ""context_notes"": ""agent initiated by scheduler hook; no runtime authority token found in SSOT""
+}
